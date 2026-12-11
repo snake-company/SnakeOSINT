@@ -20,7 +20,6 @@ Snake OSINT provides multiple intelligence and analysis tools:
 - 📋 **WHOIS Lookup** — Domain registration information.
 - 🔗 **URL Parser** — URL structure analysis.
 - 🖼️ **Image Metadata** — Image metadata extraction.
-- 📁 **JSON Export** — Export investigation results as JSON.
 - 📋 **Clipboard Support** — Easily copy results.
 
 ---
