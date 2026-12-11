@@ -1,6 +1,6 @@
  Snake OSINT
 
-An OSINT Intelligence Toolkit by Snake Company**
+An OSINT Intelligence Toolkit by Snake Company
 
 Snake OSINT is a desktop-based intelligence toolkit designed to collect, analyze, and organize publicly available information through various OSINT techniques.
 
