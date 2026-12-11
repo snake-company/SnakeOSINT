@@ -1,0 +1,28 @@
+Python Source Requirements
+
+Note: These tools and packages are required only for running the Python source code. They are not required for running the pre-built Windows EXE.
+
+Required tools:
+
+Python 3
+
+Visual Studio Code (optional)
+
+Required Python packages:
+
+dnspython
+
+Pillow
+
+python-whois
+
+Install packages:
+
+Open the VS Code terminal or command prompt and run:
+
+python -m pip install dnspython Pillow python-whois
+
+Run the source code:
+
+python SnakeOSINT_v2.2.py
+
